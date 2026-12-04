@@ -1,7 +1,6 @@
 import sqlite3
 import matplotlib.pyplot as plt
 
-
 def visualizza_predizioni(parola_input):
     conn = sqlite3.connect('iliade.db')
     cursor = conn.cursor()
